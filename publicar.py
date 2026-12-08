@@ -1,6 +1,6 @@
 """Publica en Instagram los posts APROBADOS cuya fecha y hora ya llegaron (hora de Guatemala).
 
-Usa la API de Instagram con inicio de sesión de Instagram (no requiere Página de Facebook).
+Usa la API de Instagram con inicio de sesión unificado (tokens de usuario del sistema, graph.facebook.com).
 Variables de entorno necesarias (nunca se escriben en el código):
   IG_TOKEN_PSICOLOGIA, IG_TOKEN_AXIS   tokens de acceso de larga duración de cada cuenta
   URL_BASE_IMAGENES                    URL pública donde están las carpetas de salida/
@@ -13,9 +13,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).parent
-API = "https://graph.instagram.com/v21.0"
+API = "https://graph.facebook.com/v21.0"
 GUATEMALA = timezone(timedelta(hours=-6))
 TOKENS = {"psicologia": "IG_TOKEN_PSICOLOGIA", "axis": "IG_TOKEN_AXIS"}
+# ID de cada cuenta de Instagram (no son secretos)
+IG_IDS = {"psicologia": "17841460256518432", "axis": "17841479661089478"}
 AVISO = "Esto no es asesoría financiera. El trading conlleva alto riesgo y puedes perder todo tu capital."
 
 
@@ -43,17 +45,18 @@ def esperar_contenedor(cid, token):
 
 
 def publicar_carrusel(post, token, base):
+    ig = IG_IDS[post["cuenta"]]
     n = len(post["laminas"])
     hijos = []
     for i in range(1, n + 1):
         url = f"{base}/{post['id']}/lamina-{i}.jpg"
-        hijos.append(llamar("POST", "me/media", token, image_url=url, is_carousel_item="true")["id"])
+        hijos.append(llamar("POST", f"{ig}/media", token, image_url=url, is_carousel_item="true")["id"])
     for h in hijos:
         esperar_contenedor(h, token)
-    carrusel = llamar("POST", "me/media", token, media_type="CAROUSEL",
+    carrusel = llamar("POST", f"{ig}/media", token, media_type="CAROUSEL",
                       children=",".join(hijos), caption=post["caption"])["id"]
     esperar_contenedor(carrusel, token)
-    return llamar("POST", "me/media_publish", token, creation_id=carrusel)["id"]
+    return llamar("POST", f"{ig}/media_publish", token, creation_id=carrusel)["id"]
 
 
 def main():

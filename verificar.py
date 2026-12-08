@@ -1,24 +1,18 @@
-"""Verifica que los tokens de Instagram funcionan, sin publicar nada.
-Nunca imprime los tokens: solo el usuario de cada cuenta y qué servidor respondió."""
+"""Verifica que cada token puede ver su cuenta de Instagram, sin publicar nada.
+Nunca imprime los tokens."""
 import json, os, urllib.parse, urllib.request
-
-CUENTAS = {"psicologia": "IG_TOKEN_PSICOLOGIA", "axis": "IG_TOKEN_AXIS"}
-SERVIDORES = {
-    "graph.instagram.com": "https://graph.instagram.com/v21.0/me?fields=user_id,username",
-    "graph.facebook.com": "https://graph.facebook.com/v21.0/me?fields=id,name",
-}
-
-for cuenta, var in CUENTAS.items():
+CUENTAS = {"psicologia": ("IG_TOKEN_PSICOLOGIA", "17841460256518432"),
+           "axis": ("IG_TOKEN_AXIS", "17841479661089478")}
+ok = True
+for cuenta, (var, ig) in CUENTAS.items():
     token = "".join((os.environ.get(var) or "").split())
-    if not token:
-        print(f"✖ {cuenta}: falta el secreto {var}")
-        continue
-    print(f"  {cuenta}: el código tiene {len(token)} caracteres y empieza con '{token[:4]}…'")
-    for host, url in SERVIDORES.items():
-        try:
-            with urllib.request.urlopen(f"{url}&access_token={urllib.parse.quote(token)}", timeout=30) as r:
-                datos = json.load(r)
-            print(f"✔ {cuenta}: responde {host} → {datos.get('username') or datos.get('name')} (id {datos.get('user_id') or datos.get('id')})")
-        except urllib.error.HTTPError as e:
-            msg = json.loads(e.read() or b"{}").get("error", {}).get("message", str(e))
-            print(f"· {cuenta}: {host} no acepta este token ({msg[:120]})")
+    url = f"https://graph.facebook.com/v21.0/{ig}?fields=username,media_count&access_token={urllib.parse.quote(token)}"
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            d = json.load(r)
+        print(f"✔ {cuenta}: conectada como @{d.get('username')} ({d.get('media_count')} publicaciones)")
+    except urllib.error.HTTPError as e:
+        ok = False
+        msg = json.loads(e.read() or b"{}").get("error", {}).get("message", str(e))
+        print(f"✖ {cuenta}: {msg[:160]}")
+raise SystemExit(0 if ok else 1)
