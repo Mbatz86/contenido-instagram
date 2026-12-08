@@ -90,8 +90,8 @@ function lamina(post, i) {
     const tam = largo > 70 ? 70 : largo > 50 ? 80 : 92;
     cuerpo = `
       ${post.cuenta === 'axis' ? GRAFICO_AXIS : ''}
-      <div class="zona">
-        <div class="foto">${foto ? `<img src="${foto}">` : '<span>MB</span>'}</div>
+      <div class="zona" style="${foto ? '' : 'justify-content:center;padding-bottom:80px'}">
+        ${foto ? `<div class="foto"><img src="${foto}"></div>` : ''}
         <div class="etiqueta">${esc(l.etiqueta)}</div>
         <h1 style="font-size:${tam}px;margin-top:22px">${esc(l.titulo)}</h1>
         ${l.subtitulo ? `<div class="sub">${esc(l.subtitulo)}</div>` : ''}
