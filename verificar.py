@@ -9,10 +9,11 @@ SERVIDORES = {
 }
 
 for cuenta, var in CUENTAS.items():
-    token = os.environ.get(var)
+    token = "".join((os.environ.get(var) or "").split())
     if not token:
         print(f"✖ {cuenta}: falta el secreto {var}")
         continue
+    print(f"  {cuenta}: el código tiene {len(token)} caracteres y empieza con '{token[:4]}…'")
     for host, url in SERVIDORES.items():
         try:
             with urllib.request.urlopen(f"{url}&access_token={urllib.parse.quote(token)}", timeout=30) as r:

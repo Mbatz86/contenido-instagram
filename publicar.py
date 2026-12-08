@@ -73,7 +73,7 @@ def main():
         if prueba:
             print(f"→ publicaría {post['id']} en {post['cuenta']}")
             continue
-        token = os.environ.get(TOKENS[post["cuenta"]])
+        token = "".join((os.environ.get(TOKENS[post["cuenta"]]) or "").split())
         if not token or not base:
             sys.exit("Faltan el token de la cuenta o URL_BASE_IMAGENES.")
         media_id = publicar_carrusel(post, token, base)
