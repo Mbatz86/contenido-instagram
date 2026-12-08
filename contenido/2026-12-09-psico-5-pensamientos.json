@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-09-psico-5-pensamientos",
+  "cuenta": "psicologia",
+  "fecha": "2026-12-09",
+  "hora": "19:00",
+  "tipo": "carrusel",
+  "estado": "pendiente",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Tu mente en el trabajo",
+      "titulo": "5 pensamientos que te arruinan la semana en el trabajo.",
+      "subtitulo": "Antes de que pase nada. ¿Cuál es el tuyo?"
+    },
+    {
+      "tipo": "interior",
+      "numero": "01",
+      "etiqueta": "Leer la mente",
+      "titulo": "“Si no respondo rápido, pensarán que soy incompetente.”",
+      "texto": "Supones lo que otros piensan sin tener pruebas."
+    },
+    {
+      "tipo": "interior",
+      "numero": "02",
+      "etiqueta": "Adivinar el futuro",
+      "titulo": "“Esta semana va a ser un desastre.”",
+      "texto": "Das por hecho un resultado que todavía no ocurre."
+    },
+    {
+      "tipo": "interior",
+      "numero": "03",
+      "etiqueta": "Etiquetarte",
+      "titulo": "“Me equivoqué en un correo. Soy un inútil.”",
+      "texto": "Conviertes un error puntual en lo que eres."
+    },
+    {
+      "tipo": "interior",
+      "numero": "04",
+      "etiqueta": "Los “debería”",
+      "titulo": "“Debo poder con todo.”",
+      "texto": "Reglas rígidas que te exigen perfección y te dejan agotado."
+    },
+    {
+      "tipo": "interior",
+      "numero": "05",
+      "etiqueta": "Personalizar",
+      "titulo": "“El jefe no me saludó: algo hice mal.”",
+      "texto": "Asumes que lo que hacen los demás es por ti."
+    },
+    {
+      "tipo": "interior",
+      "numero": "1 min",
+      "etiqueta": "Ejercicio TCC",
+      "titulo": "Ponlo a prueba",
+      "texto": "Escribe el pensamiento y pregúntate: ¿Qué evidencia tengo a favor? ¿Y en contra? ¿Cómo lo vería un amigo?"
+    },
+    {
+      "tipo": "cta",
+      "etiqueta": "Tu turno",
+      "titulo": "¿Cuál de los 5 es el tuyo?",
+      "texto": "Escríbelo en comentarios. Y si quieres trabajarlo conmigo, escríbeme por WhatsApp desde el enlace de mi perfil.",
+      "boton": "Escribe TERAPIA"
+    }
+  ],
+  "caption": "¿Te ha pasado que la semana se arruina antes de que pase algo malo? Muchas veces no es el trabajo: son los pensamientos con los que llegas.\n\nEn terapia cognitivo-conductual (TCC) les llamamos distorsiones cognitivas. No son la verdad: son hábitos de pensamiento, y se pueden entrenar.\n\nPruébalo con el ejercicio de 1 minuto de la lámina 7.\n\n¿Cuál de los 5 es el tuyo? Escríbelo en comentarios 👇\n\nSi el estrés laboral o la ansiedad te están pesando, escríbeme TERAPIA al WhatsApp del perfil.\n\n#psicologoguatemala #estreslaboral #ansiedad #TCC #terapiaonline"
+}

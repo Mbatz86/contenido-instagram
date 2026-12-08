@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-09-axis-falacia-jugador",
+  "cuenta": "axis",
+  "fecha": "2026-12-09",
+  "hora": "19:30",
+  "tipo": "carrusel",
+  "estado": "pendiente",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Distorsiones que vacían cuentas · N.º 1",
+      "titulo": "“Llevo 4 pérdidas. La siguiente tiene que ganar.”",
+      "subtitulo": "La falacia del jugador, explicada por un psicólogo que opera."
+    },
+    {
+      "tipo": "interior",
+      "numero": "?",
+      "etiqueta": "Qué es",
+      "titulo": "La falacia del jugador",
+      "texto": "Creer que después de varias pérdidas seguidas ahora “te toca” ganar. Tu cerebro busca un equilibrio que el mercado no tiene."
+    },
+    {
+      "tipo": "interior",
+      "numero": "01",
+      "etiqueta": "La realidad",
+      "titulo": "Cada operación es independiente",
+      "texto": "El mercado no sabe que llevas 4 pérdidas. Tu próxima operación no tiene más probabilidad de ganar por eso."
+    },
+    {
+      "tipo": "interior",
+      "numero": "02",
+      "etiqueta": "El peligro",
+      "titulo": "Subes el riesgo cuando peor operas",
+      "texto": "“Si ya me toca, entro con más lote.” Así una mala racha se convierte en una cuenta quemada."
+    },
+    {
+      "tipo": "interior",
+      "numero": "03",
+      "etiqueta": "Lo que pasa en tu mente",
+      "titulo": "No es intuición, es urgencia",
+      "texto": "Después de perder, buscas alivio rápido. Esa urgencia se disfraza de “presentimiento” y te hace saltarte el plan."
+    },
+    {
+      "tipo": "interior",
+      "numero": "04",
+      "etiqueta": "Mi regla",
+      "titulo": "Tras una pérdida, el riesgo baja",
+      "texto": "Nunca subo el lote para recuperar. Después de perder, la siguiente operación va con el mismo riesgo o menos."
+    },
+    {
+      "tipo": "cta",
+      "etiqueta": "Guárdalo",
+      "titulo": "El mercado no te debe nada.",
+      "texto": "Guarda este post para tu próxima racha perdedora. ¿Te ha pasado? Cuéntamelo en comentarios.",
+      "boton": "Escribe AXIS"
+    }
+  ],
+  "caption": "“Llevo 4 pérdidas, la siguiente tiene que ganar.” Si alguna vez lo pensaste, no eres el único: es una de las trampas mentales más comunes en el trading.\n\nSe llama falacia del jugador: creer que después de una racha perdedora “te toca” ganar. Pero cada operación es independiente, y esa idea te empuja a subir el riesgo justo cuando peor estás operando.\n\nMi regla: después de una pérdida, el riesgo baja. Nunca sube.\n\nEsta es la número 1 de la serie Distorsiones que vacían cuentas. Guárdala para tu próxima mala racha y cuéntame en comentarios si te ha pasado 👇\n\nEscribe AXIS por mensaje directo si quieres trabajar tu disciplina.\n\n⚠️ Esto no es asesoría financiera. El trading conlleva alto riesgo y puedes perder todo tu capital.\n\n#psicologiadeltrading #gestiondelriesgo #tradingenespañol #indicessinteticos #traderlatino"
+}
