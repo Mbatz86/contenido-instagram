@@ -58,7 +58,7 @@ function css(m) {
   .sub{font-size:38px;line-height:1.45;margin-top:34px}
   .foto{width:290px;height:290px;border-radius:50%;border:9px solid ${m.acento};overflow:hidden;background:${m.barra};
         display:flex;align-items:center;justify-content:center;margin-bottom:64px;flex-shrink:0}
-  .foto img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+  .foto img{width:100%;height:100%;object-fit:cover;object-position:center}
   .foto span{font-weight:600;font-size:96px;color:${m.fondo === '#0E1A24' ? '#FFFFFF' : m.fondo};letter-spacing:4px}
   .numero{font-weight:700;font-size:170px;line-height:1;color:${m.acento};margin-bottom:28px}
   .linea{width:110px;height:6px;border-radius:3px;background:${m.acento};margin:40px 0}
@@ -100,7 +100,7 @@ function lamina(post, i) {
   } else if (l.tipo === 'interior') {
     cuerpo = `
       <div class="zona" style="justify-content:center;padding-bottom:60px">
-        <div class="numero">${String(i + 1).padStart(2, '0')}</div>
+        ${(l.numero ?? String(i + 1).padStart(2, '0')) ? `<div class="numero">${esc(l.numero ?? String(i + 1).padStart(2, '0'))}</div>` : ''}
         <div class="etiqueta">${esc(l.etiqueta)}</div>
         <h1 style="font-size:68px;margin-top:20px">${esc(l.titulo)}</h1>
         <div class="linea"></div>

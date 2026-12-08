@@ -7,13 +7,61 @@
   "fijar": true,
   "estado": "pendiente",
   "laminas": [
-    {"tipo": "portada", "etiqueta": "Checklist de tilt", "titulo": "Tilt: 5 señales para cerrar la plataforma.", "subtitulo": "Guárdalo y revísalo antes de tu próxima entrada."},
-    {"tipo": "interior", "etiqueta": "Señal 1", "titulo": "Entraste sin el setup completo", "texto": "Te faltaba una confirmación y entraste igual. Ya no sigues tu plan: sigues una emoción."},
-    {"tipo": "interior", "etiqueta": "Señal 2", "titulo": "Quieres recuperar lo perdido hoy", "texto": "Cuando la meta pasa a ser “quedar en cero”, el riesgo sube y el análisis baja. Eso es revancha."},
-    {"tipo": "interior", "etiqueta": "Señal 3", "titulo": "Moviste el stop “solo esta vez”", "texto": "El stop lo pusiste con la cabeza fría. Moverlo en caliente es negociar con la pérdida."},
-    {"tipo": "interior", "etiqueta": "Señal 4", "titulo": "Calor, tensión o rabia en el cuerpo", "texto": "Mandíbula apretada, pulso alto, ganas de golpear la mesa. Tu cuerpo avisa antes que tu cuenta."},
-    {"tipo": "interior", "etiqueta": "Señal 5", "titulo": "Ya no sabes cuántas operaciones llevas", "texto": "Si perdiste la cuenta, perdiste el control. Por eso mi regla es una operación al día."},
-    {"tipo": "cta", "etiqueta": "Mi regla", "titulo": "Una sola señal basta para cerrar.", "texto": "Cierra la plataforma, levántate y vuelve mañana. El mercado va a seguir ahí. Tu capital, solo si lo cuidas.", "boton": "Escribe AXIS"}
+    {
+      "tipo": "portada",
+      "etiqueta": "Checklist de tilt",
+      "titulo": "Tilt: 5 señales de que debes parar de operar.",
+      "subtitulo": "Guárdalo y revísalo antes de tu próxima entrada."
+    },
+    {
+      "tipo": "interior",
+      "numero": "?",
+      "etiqueta": "Primero: qué es el tilt",
+      "titulo": "Operar con la emoción, no con tu plan",
+      "texto": "La palabra viene del póker. Es cuando la frustración, la rabia o las ganas de recuperar toman el control y empiezas a operar en automático."
+    },
+    {
+      "tipo": "interior",
+      "numero": "01",
+      "etiqueta": "Señal 1",
+      "titulo": "Entraste sin el setup completo",
+      "texto": "Te faltaba una confirmación y entraste igual. Ya no sigues tu plan: sigues una emoción."
+    },
+    {
+      "tipo": "interior",
+      "numero": "02",
+      "etiqueta": "Señal 2",
+      "titulo": "Quieres recuperar lo perdido hoy",
+      "texto": "Cuando la meta pasa a ser “quedar en cero”, el riesgo sube y el análisis baja. Eso es revancha."
+    },
+    {
+      "tipo": "interior",
+      "numero": "03",
+      "etiqueta": "Señal 3",
+      "titulo": "Moviste el stop “solo esta vez”",
+      "texto": "El stop lo pusiste con la cabeza fría. Moverlo en caliente es negociar con la pérdida."
+    },
+    {
+      "tipo": "interior",
+      "numero": "04",
+      "etiqueta": "Señal 4",
+      "titulo": "Calor, tensión o rabia en el cuerpo",
+      "texto": "Mandíbula apretada, pulso alto, ganas de golpear la mesa. Tu cuerpo avisa antes que tu cuenta."
+    },
+    {
+      "tipo": "interior",
+      "numero": "05",
+      "etiqueta": "Señal 5",
+      "titulo": "Ya no sabes cuántas operaciones llevas",
+      "texto": "Si perdiste la cuenta, perdiste el control. Por eso mi regla es una operación al día."
+    },
+    {
+      "tipo": "cta",
+      "etiqueta": "Mi regla",
+      "titulo": "Una sola señal basta para parar.",
+      "texto": "Cierra la plataforma por hoy, levántate y vuelve mañana. El mercado va a seguir ahí. Tu capital, solo si lo cuidas.",
+      "boton": "Escribe AXIS"
+    }
   ],
-  "caption": "El tilt no avisa con una alarma. Avisa con pequeñas señales que casi siempre ignoramos.\n\nSi notas una sola de estas 5, cierra la plataforma por hoy:\n1. Entraste sin el setup completo\n2. Quieres recuperar lo perdido hoy\n3. Moviste el stop “solo esta vez”\n4. Calor, tensión o rabia en el cuerpo\n5. Ya no sabes cuántas operaciones llevas\n\nGuarda este post y revísalo antes de operar. ¿Cuál te ha pasado más? 👇\n\nEscribe AXIS por mensaje directo si quieres trabajar tu disciplina.\n\n⚠️ Esto no es asesoría financiera. El trading conlleva alto riesgo y puedes perder todo tu capital.\n\n#trading #psicologiadeltrading #tilt #trader #indicessinteticos"
+  "caption": "El tilt es cuando dejas de operar con tu plan y empiezas a operar con la emoción: frustración, rabia o ganas de recuperar lo perdido.\n\nNo avisa con una alarma. Avisa con pequeñas señales que casi siempre ignoramos. Si notas una sola de estas 5, para de operar por hoy:\n1. Entraste sin el setup completo\n2. Quieres recuperar lo perdido hoy\n3. Moviste el stop “solo esta vez”\n4. Calor, tensión o rabia en el cuerpo\n5. Ya no sabes cuántas operaciones llevas\n\nGuarda este post y revísalo antes de operar. ¿Cuál te ha pasado más? 👇\n\nEscribe AXIS por mensaje directo si quieres trabajar tu disciplina.\n\n⚠️ Esto no es asesoría financiera. El trading conlleva alto riesgo y puedes perder todo tu capital.\n\n#trading #psicologiadeltrading #tilt #trader #indicessinteticos"
 }
