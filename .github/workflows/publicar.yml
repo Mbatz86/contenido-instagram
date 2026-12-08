@@ -3,7 +3,12 @@ name: Publicar en Instagram
 on:
   schedule:
     - cron: "*/30 0-3 * * *"   # cada 30 min entre 00:00 y 03:00 UTC = 6:00–9:00 p. m. en Guatemala
-  workflow_dispatch: {}          # botón para publicar a mano desde GitHub
+  workflow_dispatch:              # botón en GitHub: publicar ahora o solo verificar la conexión
+    inputs:
+      solo_verificar:
+        description: "Solo verificar la conexión (no publica nada)"
+        type: boolean
+        default: true
 permissions:
   contents: write
 concurrency: publicar
@@ -12,13 +17,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Verificar conexión
+        if: ${{ inputs.solo_verificar }}
+        env:
+          IG_TOKEN_PSICOLOGIA: ${{ secrets.IG_TOKEN_PSICOLOGIA }}
+          IG_TOKEN_AXIS: ${{ secrets.IG_TOKEN_AXIS }}
+        run: python3 verificar.py
       - name: Publicar lo que toca
+        if: ${{ !inputs.solo_verificar }}
         env:
           IG_TOKEN_PSICOLOGIA: ${{ secrets.IG_TOKEN_PSICOLOGIA }}
           IG_TOKEN_AXIS: ${{ secrets.IG_TOKEN_AXIS }}
           URL_BASE_IMAGENES: https://raw.githubusercontent.com/${{ github.repository }}/main/salida
         run: python3 publicar.py
       - name: Guardar el estado "publicado"
+        if: ${{ !inputs.solo_verificar }}
         run: |
           git config user.name "publicador-instagram"
           git config user.email "actions@users.noreply.github.com"
