@@ -46,7 +46,7 @@ def publicar_carrusel(post, token, base):
     n = len(post["laminas"])
     hijos = []
     for i in range(1, n + 1):
-        url = f"{base}/{post['id']}/lamina-{i}.png"
+        url = f"{base}/{post['id']}/lamina-{i}.jpg"
         hijos.append(llamar("POST", "me/media", token, image_url=url, is_carousel_item="true")["id"])
     for h in hijos:
         esperar_contenedor(h, token)

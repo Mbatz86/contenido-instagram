@@ -137,8 +137,9 @@ async function renderizar(archivo, browser) {
     fs.writeFileSync(html, lamina(post, i));
     await page.goto('file://' + html);
     await page.evaluate(() => document.fonts.ready);
-    const png = path.join(dir, `lamina-${i + 1}.png`);
-    await page.screenshot({ path: png });
+    // Instagram solo acepta JPG para publicar por API
+    const png = path.join(dir, `lamina-${i + 1}.jpg`);
+    await page.screenshot({ path: png, type: 'jpeg', quality: 95 });
     fs.unlinkSync(html);
     imagenes.push(path.relative(RAIZ, png));
   }
