@@ -22,7 +22,8 @@ jobs:
         env:
           IG_TOKEN_PSICOLOGIA: ${{ secrets.IG_TOKEN_PSICOLOGIA }}
           IG_TOKEN_AXIS: ${{ secrets.IG_TOKEN_AXIS }}
-        run: python3 verificar.py
+          URL_BASE_IMAGENES: https://raw.githubusercontent.com/${{ github.repository }}/main/salida
+        run: python3 verificar.py && python3 publicar.py --preparar
       - name: Publicar lo que toca
         if: ${{ !inputs.solo_verificar }}
         env:

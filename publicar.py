@@ -44,7 +44,7 @@ def esperar_contenedor(cid, token):
     raise TimeoutError(f"El contenedor {cid} no terminó de procesarse")
 
 
-def publicar_carrusel(post, token, base):
+def publicar_carrusel(post, token, base, solo_preparar=False):
     ig = IG_IDS[post["cuenta"]]
     n = len(post["laminas"])
     hijos = []
@@ -56,11 +56,14 @@ def publicar_carrusel(post, token, base):
     carrusel = llamar("POST", f"{ig}/media", token, media_type="CAROUSEL",
                       children=",".join(hijos), caption=post["caption"])["id"]
     esperar_contenedor(carrusel, token)
+    if solo_preparar:
+        return None
     return llamar("POST", f"{ig}/media_publish", token, creation_id=carrusel)["id"]
 
 
 def main():
     prueba = "--prueba" in sys.argv
+    preparar = "--preparar" in sys.argv  # crea los posts en Instagram sin publicarlos (prueba real)
     base = os.environ.get("URL_BASE_IMAGENES", "").rstrip("/")
     ahora = datetime.now(GUATEMALA)
     for archivo in sorted((RAIZ / "contenido").glob("*.json")):
@@ -68,7 +71,7 @@ def main():
         if post.get("estado") != "aprobado":
             continue
         cuando = datetime.fromisoformat(f"{post['fecha']}T{post['hora']}").replace(tzinfo=GUATEMALA)
-        if cuando > ahora:
+        if cuando > ahora and not preparar:
             continue
         if post["cuenta"] == "axis" and AVISO not in post["caption"]:
             print(f"✖ {post['id']}: falta el aviso de riesgo; no se publica.")
@@ -79,6 +82,10 @@ def main():
         token = "".join((os.environ.get(TOKENS[post["cuenta"]]) or "").split())
         if not token or not base:
             sys.exit("Faltan el token de la cuenta o URL_BASE_IMAGENES.")
+        if preparar:
+            publicar_carrusel(post, token, base, solo_preparar=True)
+            print(f"✔ {post['id']}: Instagram aceptó las {len(post['laminas'])} láminas y el texto (no se publicó)")
+            continue
         media_id = publicar_carrusel(post, token, base)
         post["estado"] = "publicado"
         post["media_id"] = media_id

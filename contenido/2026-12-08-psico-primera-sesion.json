@@ -5,15 +5,51 @@
   "hora": "19:00",
   "tipo": "carrusel",
   "fijar": true,
-  "estado": "pendiente",
+  "estado": "aprobado",
   "laminas": [
-    {"tipo": "portada", "etiqueta": "Primera vez en terapia", "titulo": "¿Nunca has ido a terapia? Así es la primera sesión conmigo.", "subtitulo": "Paso a paso, sin sorpresas."},
-    {"tipo": "interior", "etiqueta": "Paso 1", "titulo": "Me escribes y agendamos", "texto": "Me mandas TERAPIA por WhatsApp. Resolvemos tus dudas y elegimos día y hora. Sin compromiso."},
-    {"tipo": "interior", "etiqueta": "Paso 2", "titulo": "Te conectas desde un lugar privado", "texto": "Es por videollamada. Solo necesitas tu celular o computadora, audífonos y un espacio donde nadie te escuche."},
-    {"tipo": "interior", "etiqueta": "Paso 3", "titulo": "Hablamos de qué te trae", "texto": "Tú decides cuánto contar. Yo pregunto para entender qué te pasa, desde cuándo y qué te gustaría cambiar."},
-    {"tipo": "interior", "etiqueta": "Paso 4", "titulo": "Sales con una herramienta concreta", "texto": "No es solo hablar. Te llevas un ejercicio de TCC para practicar durante la semana."},
-    {"tipo": "interior", "etiqueta": "Importante", "titulo": "Lo que hablamos es confidencial", "texto": "Lo que compartes en sesión se queda en sesión, como lo exige la ética profesional del psicólogo."},
-    {"tipo": "cta", "etiqueta": "Tu turno", "titulo": "¿Te animas a dar el primer paso?", "texto": "Escríbeme por WhatsApp desde el enlace de mi perfil. La primera conversación es sin compromiso.", "boton": "Escribe TERAPIA"}
+    {
+      "tipo": "portada",
+      "etiqueta": "Primera vez en terapia",
+      "titulo": "¿Nunca has ido a terapia? Así es la primera sesión conmigo.",
+      "subtitulo": "Paso a paso, sin sorpresas."
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Paso 1",
+      "titulo": "Me escribes y agendamos",
+      "texto": "Me mandas TERAPIA por WhatsApp. Resolvemos tus dudas y elegimos día y hora. Sin compromiso."
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Paso 2",
+      "titulo": "Te conectas desde un lugar privado",
+      "texto": "Es por videollamada. Solo necesitas tu celular o computadora, audífonos y un espacio donde nadie te escuche."
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Paso 3",
+      "titulo": "Hablamos de qué te trae",
+      "texto": "Tú decides cuánto contar. Yo pregunto para entender qué te pasa, desde cuándo y qué te gustaría cambiar."
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Paso 4",
+      "titulo": "Sales con una herramienta concreta",
+      "texto": "No es solo hablar. Te llevas un ejercicio de TCC para practicar durante la semana."
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Importante",
+      "titulo": "Lo que hablamos es confidencial",
+      "texto": "Lo que compartes en sesión se queda en sesión, como lo exige la ética profesional del psicólogo."
+    },
+    {
+      "tipo": "cta",
+      "etiqueta": "Tu turno",
+      "titulo": "¿Te animas a dar el primer paso?",
+      "texto": "Escríbeme por WhatsApp desde el enlace de mi perfil. La primera conversación es sin compromiso.",
+      "boton": "Escribe TERAPIA"
+    }
   ],
-  "caption": "Si nunca has ido a terapia, es normal no saber qué esperar. 🤝\n\nAsí es la primera sesión conmigo, paso a paso: agendamos por WhatsApp, nos vemos por videollamada desde un lugar privado, hablamos de lo que te trae y sales con una herramienta concreta para la semana.\n\nAtiendo online en Guatemala y EE. UU., y presencial en Ciudad de Guatemala.\n\nEscríbeme TERAPIA al WhatsApp del perfil. Guarda este post para cuando lo necesites.\n\n#psicologoguatemala #terapiaonline #primerasesion #TCC #saludmental"
+  "caption": "Si nunca has ido a terapia, es normal no saber qué esperar. 🤝\n\nAsí es la primera sesión conmigo, paso a paso: agendamos por WhatsApp, nos vemos por videollamada desde un lugar privado, hablamos de lo que te trae y sales con una herramienta concreta para la semana.\n\nAtiendo online en Guatemala y EE. UU., y presencial en Ciudad de Guatemala.\n\nEscríbeme TERAPIA al WhatsApp del perfil. Guarda este post para cuando lo necesites.\n\n#psicologoguatemala #terapiaonline #ansiedad #saludmentalmasculina #guatemaltecosenusa"
 }
