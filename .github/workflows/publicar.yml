@@ -1,0 +1,26 @@
+# Publica en Instagram los posts aprobados cuando llega su hora (6–9 p. m. de Guatemala).
+name: Publicar en Instagram
+on:
+  schedule:
+    - cron: "*/30 0-3 * * *"   # cada 30 min entre 00:00 y 03:00 UTC = 6:00–9:00 p. m. en Guatemala
+  workflow_dispatch: {}          # botón para publicar a mano desde GitHub
+permissions:
+  contents: write
+concurrency: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar lo que toca
+        env:
+          IG_TOKEN_PSICOLOGIA: ${{ secrets.IG_TOKEN_PSICOLOGIA }}
+          IG_TOKEN_AXIS: ${{ secrets.IG_TOKEN_AXIS }}
+          URL_BASE_IMAGENES: https://raw.githubusercontent.com/${{ github.repository }}/main/salida
+        run: python3 publicar.py
+      - name: Guardar el estado "publicado"
+        run: |
+          git config user.name "publicador-instagram"
+          git config user.email "actions@users.noreply.github.com"
+          git add contenido
+          git diff --cached --quiet || (git commit -m "Marcar posts publicados" && git push)
