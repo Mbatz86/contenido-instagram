@@ -5,7 +5,7 @@
   "hora": "19:00",
   "tipo": "carrusel",
   "fijar": true,
-  "estado": "aprobado",
+  "estado": "publicado",
   "laminas": [
     {
       "tipo": "portada",
@@ -51,5 +51,7 @@
       "boton": "Escribe TERAPIA"
     }
   ],
-  "caption": "Si nunca has ido a terapia, es normal no saber qué esperar. 🤝\n\nAsí es la primera sesión conmigo, paso a paso: agendamos por WhatsApp, nos vemos por videollamada desde un lugar privado, hablamos de lo que te trae y sales con una herramienta concreta para la semana.\n\nAtiendo online en Guatemala y EE. UU., y presencial en Ciudad de Guatemala.\n\nEscríbeme TERAPIA al WhatsApp del perfil. Guarda este post para cuando lo necesites.\n\n#psicologoguatemala #terapiaonline #ansiedad #saludmentalmasculina #guatemaltecosenusa"
+  "caption": "Si nunca has ido a terapia, es normal no saber qué esperar. 🤝\n\nAsí es la primera sesión conmigo, paso a paso: agendamos por WhatsApp, nos vemos por videollamada desde un lugar privado, hablamos de lo que te trae y sales con una herramienta concreta para la semana.\n\nAtiendo online en Guatemala y EE. UU., y presencial en Ciudad de Guatemala.\n\nEscríbeme TERAPIA al WhatsApp del perfil. Guarda este post para cuando lo necesites.\n\n#psicologoguatemala #terapiaonline #ansiedad #saludmentalmasculina #guatemaltecosenusa",
+  "media_id": "18125338460062623",
+  "publicado_en": "2026-12-08T19:12-06:00"
 }
