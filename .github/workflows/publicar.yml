@@ -2,7 +2,9 @@
 name: Publicar en Instagram
 on:
   schedule:
-    - cron: "*/30 0-3 * * *"   # cada 30 min entre 00:00 y 03:00 UTC = 6:00–9:00 p. m. en Guatemala
+    # Cada 10 min de 6:00 a 9:59 p. m. (Guatemala), en minutos "raros": GitHub se salta
+    # a menudo las ejecuciones en punto y a la media hora. Si una falla, la siguiente publica lo pendiente.
+    - cron: "7,17,27,37,47,57 0-3 * * *"
   workflow_dispatch:              # botón en GitHub: publicar ahora o solo verificar la conexión
     inputs:
       solo_verificar:
