@@ -1,4 +1,4 @@
-# Publica en Instagram los posts aprobados cuando llega su hora (6–9 p. m. de Guatemala).
+# Publica en Instagram los posts aprobados cuando llega su hora (de 6 a. m. a 10 p. m., hora de Guatemala).
 name: Publicar en Instagram
 on:
   schedule:
