@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-10-axis-rutina-10-min",
+  "cuenta": "axis",
+  "fecha": "2026-12-10",
+  "hora": "20:00",
+  "tipo": "carrusel",
+  "estado": "pendiente",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Mi proceso real",
+      "titulo": "Mi rutina de 10 minutos antes de abrir TradingView.",
+      "subtitulo": "Lo que hago antes de cualquier operación."
+    },
+    {
+      "tipo": "interior",
+      "numero": "01",
+      "etiqueta": "Minutos 0 a 2",
+      "titulo": "Respiro antes de mirar el precio",
+      "texto": "Dos minutos de respiración lenta. Si llego acelerado al gráfico, opero acelerado."
+    },
+    {
+      "tipo": "interior",
+      "numero": "02",
+      "etiqueta": "Minutos 2 a 5",
+      "titulo": "Estructura en D1, H4 y H1",
+      "texto": "Primero el panorama grande, después el detalle. Así no me dejo llevar por una sola vela."
+    },
+    {
+      "tipo": "interior",
+      "numero": "03",
+      "etiqueta": "Minutos 5 a 8",
+      "titulo": "Marco niveles y escribo el plan",
+      "texto": "Dónde entraría, dónde va mi stop y dónde salgo. Si no lo puedo escribir, no lo tengo claro."
+    },
+    {
+      "tipo": "interior",
+      "numero": "04",
+      "etiqueta": "Minutos 8 a 10",
+      "titulo": "Me recuerdo mi límite",
+      "texto": "Una sola operación al día. Salga bien o mal, termino por hoy."
+    },
+    {
+      "tipo": "interior",
+      "numero": "05",
+      "etiqueta": "La regla de oro",
+      "titulo": "Si no hay setup, no hay trade.",
+      "texto": "No operar también es una decisión, y muchas veces es la mejor del día."
+    },
+    {
+      "tipo": "cta",
+      "etiqueta": "Tu turno",
+      "titulo": "¿Cuál es tu rutina antes de operar?",
+      "texto": "Cuéntamela en comentarios. Y guarda la mía para tu próxima sesión.",
+      "boton": "Escribe AXIS"
+    }
+  ],
+  "caption": "Antes de abrir TradingView tengo una rutina de 10 minutos. No es para encontrar más entradas: es para llegar al gráfico con la cabeza fría.\n\n1. Respiración lenta, 2 minutos\n2. Estructura en D1, H4 y H1\n3. Marco niveles y escribo el plan\n4. Me recuerdo mi límite: una operación al día\n\nY una regla que no negocio: si no hay setup, no hay trade.\n\n¿Cuál es tu rutina antes de operar? Cuéntamela en comentarios 👇\n\nEscribe AXIS por mensaje directo si quieres trabajar tu disciplina.\n\n⚠️ Esto no es asesoría financiera. El trading conlleva alto riesgo y puedes perder todo tu capital.\n\n#psicologiadeltrading #tradingenespañol #tradingview #disciplina #traderlatino"
+}

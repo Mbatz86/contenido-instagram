@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-10-psico-entrevista-ansiedad",
+  "cuenta": "psicologia",
+  "fecha": "2026-12-10",
+  "hora": "19:30",
+  "tipo": "carrusel",
+  "estado": "pendiente",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Lo que veía en RR. HH.",
+      "titulo": "Trabajé en Recursos Humanos. Esto es lo que la ansiedad te hace en una entrevista.",
+      "subtitulo": "Y cómo prepararte para que no te gane."
+    },
+    {
+      "tipo": "interior",
+      "numero": "01",
+      "etiqueta": "Lo que pasa",
+      "titulo": "Hablas rápido o te quedas en blanco",
+      "texto": "La ansiedad acelera tu cuerpo: el corazón se acelera, la respiración se corta y la memoria se bloquea justo cuando más la necesitas."
+    },
+    {
+      "tipo": "interior",
+      "numero": "02",
+      "etiqueta": "Lo que pasa",
+      "titulo": "Te disculpas por todo",
+      "texto": "“Perdón, no sé si me explico.” Pedir perdón a cada rato transmite inseguridad, aunque tengas la experiencia."
+    },
+    {
+      "tipo": "interior",
+      "numero": "03",
+      "etiqueta": "Desde el otro lado de la mesa",
+      "titulo": "Lo que sí nota el entrevistador",
+      "texto": "Los nervios casi siempre se notan y casi siempre se perdonan. Lo que más pesa es que des ejemplos concretos de lo que has hecho."
+    },
+    {
+      "tipo": "interior",
+      "numero": "04",
+      "etiqueta": "Antes de entrar",
+      "titulo": "Respiración 4-6",
+      "texto": "Inhala en 4 segundos y exhala en 6. Repite 5 veces. Exhalar más largo le dice a tu cuerpo que no hay peligro."
+    },
+    {
+      "tipo": "interior",
+      "numero": "05",
+      "etiqueta": "La preparación que funciona",
+      "titulo": "Prepara 3 historias de logros",
+      "texto": "Para cada una: la situación, lo que hiciste y el resultado. Cuando te bloquees, tendrás de dónde agarrarte."
+    },
+    {
+      "tipo": "cta",
+      "etiqueta": "Tu turno",
+      "titulo": "¿Tienes una entrevista pronto?",
+      "texto": "Guarda este post y practícalo antes. Si la ansiedad no te deja avanzar en tu trabajo, escríbeme por WhatsApp desde el enlace de mi perfil.",
+      "boton": "Escribe TERAPIA"
+    }
+  ],
+  "caption": "Trabajé años en Recursos Humanos y vi a mucha gente buena perder una oportunidad por la ansiedad, no por falta de capacidad.\n\nEn una entrevista la ansiedad hace que hables rápido, te quedes en blanco o te disculpes por todo. La buena noticia: se puede preparar.\n\nAntes de entrar, haz la respiración 4-6. Y lleva listas 3 historias de logros: la situación, lo que hiciste y el resultado.\n\n¿Tienes una entrevista pronto? Guarda este post y compártelo con quien esté buscando trabajo 👇\n\nSi la ansiedad te está frenando en lo laboral, escríbeme TERAPIA al WhatsApp del perfil.\n\n#psicologoguatemala #entrevistadetrabajo #ansiedad #empleoguatemala #terapiaonline"
+}
