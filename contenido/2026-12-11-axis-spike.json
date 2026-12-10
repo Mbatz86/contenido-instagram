@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-axis-spike",
+  "cuenta": "axis",
+  "fecha": "2026-12-11",
+  "hora": "19:30",
+  "tipo": "reel",
+  "estado": "pendiente",
+  "escenas": [
+    {"etiqueta": "Psicología del trading", "titulo": "Qué le pasa a tu cerebro en un spike.", "segundos": 4},
+    {"etiqueta": "Tu cuerpo", "titulo": "Se activa la alarma.", "texto": "Corazón rápido, respiración corta, manos tensas. Tu cuerpo lo vive como peligro.", "segundos": 5},
+    {"etiqueta": "Tu cabeza", "titulo": "Y empiezas a decidir peor.", "texto": "Entras tarde. Mueves el stop. Duplicas el lote “para recuperar”.", "segundos": 5.5},
+    {"etiqueta": "Técnica de 30 segundos", "titulo": "Antes de tocar nada:", "texto": "Manos fuera del mouse. Exhala largo 3 veces. Nombra la emoción: “esto es miedo”.", "segundos": 6},
+    {"etiqueta": "La pregunta clave", "titulo": "¿Esta entrada estaba en mi plan antes del spike?", "caja": "Si la respuesta es no, no entras.", "segundos": 5.5},
+    {"etiqueta": "AXIS", "titulo": "El mercado se mueve rápido. Tú no tienes que hacerlo.", "boton": "Sígueme para más", "segundos": 5}
+  ],
+  "caption": "Un spike no solo mueve el precio. También mueve tu sistema nervioso.\n\nEn segundos tu cuerpo entra en modo alarma y tu cabeza empieza a tomar atajos: entras tarde, mueves el stop o subes el lote para recuperar.\n\nTécnica de 30 segundos antes de hacer cualquier cosa:\n• Manos fuera del mouse.\n• Exhala largo 3 veces.\n• Nombra la emoción.\n\nY hazte una sola pregunta: ¿esta entrada estaba en mi plan antes del spike?\n\nGuárdalo y compártelo con ese trader que opera con el corazón acelerado.\n\n⚠️ Esto no es asesoría financiera. El trading conlleva alto riesgo y puedes perder todo tu capital. Contenido educativo sobre psicología y gestión emocional.\n\n#psicologiadeltrading #tradingenespañol #indicessinteticos #disciplina #traderlatino"
+}

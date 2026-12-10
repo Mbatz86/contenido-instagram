@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-psico-registro-pensamientos",
+  "cuenta": "psicologia",
+  "fecha": "2026-12-11",
+  "hora": "19:00",
+  "tipo": "reel",
+  "estado": "pendiente",
+  "escenas": [
+    {"etiqueta": "Herramienta de TCC", "titulo": "Registro de pensamientos en 60 segundos.", "segundos": 4},
+    {"etiqueta": "1 · La situación", "titulo": "Mi jefe me pidió hablar mañana.", "texto": "Escribe solo el hecho. Sin interpretarlo.", "segundos": 4.5},
+    {"etiqueta": "2 · El pensamiento", "titulo": "“Me van a despedir.”", "caja": "Ansiedad: 8/10", "segundos": 4.5},
+    {"etiqueta": "3 · La evidencia", "titulo": "¿Qué dice que NO es tan así?", "texto": "Mis evaluaciones han sido buenas. No dijo que fuera algo malo.", "segundos": 5.5},
+    {"etiqueta": "4 · Pensamiento alternativo", "titulo": "“Puede ser cualquier tema. Mañana lo sabré.”", "caja": "Ansiedad: 4/10", "segundos": 5},
+    {"etiqueta": "La idea", "titulo": "No se trata de pensar positivo.", "texto": "Se trata de pensar con evidencia.", "segundos": 4.5},
+    {"etiqueta": "¿La quieres?", "titulo": "Te regalo la plantilla.", "texto": "Escríbeme PLANTILLA al WhatsApp y te la envío.", "boton": "Link en mi perfil", "segundos": 5}
+  ],
+  "caption": "Cuando la ansiedad sube, tu mente da por hecho lo peor. El registro de pensamientos es una de las herramientas más usadas en Terapia Cognitivo-Conductual para frenar eso.\n\n1. Escribe la situación (solo el hecho).\n2. Anota el pensamiento automático y cuánto te afecta (0-10).\n3. Busca la evidencia a favor y en contra.\n4. Escribe un pensamiento alternativo más justo y vuelve a medir.\n\nNo es pensar positivo. Es pensar con evidencia.\n\n¿Quieres la plantilla para imprimir? Escríbeme PLANTILLA al WhatsApp (link en mi perfil) y te la envío.\n\nGuárdalo para la próxima vez que tu mente se adelante.\n\n#psicologoguatemala #terapiacognitivoconductual #ansiedad #saludmental #terapiaonline"
+}
