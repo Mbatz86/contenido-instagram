@@ -2,8 +2,10 @@
 name: Publicar en Instagram
 on:
   schedule:
-    # Cada 10 min de 6:00 a 9:59 p. m. (Guatemala), en minutos "raros": GitHub se salta
-    # a menudo las ejecuciones en punto y a la media hora. Si una falla, la siguiente publica lo pendiente.
+    # Cada 10 min de 6:00 a. m. a 9:59 p. m. (Guatemala = UTC-6), en minutos "raros":
+    # GitHub se salta a menudo las ejecuciones en punto y a la media hora.
+    # Si una falla, la siguiente publica lo pendiente. Respaldo: tarea programada de Claude.
+    - cron: "7,17,27,37,47,57 12-23 * * *"
     - cron: "7,17,27,37,47,57 0-3 * * *"
   workflow_dispatch:              # botón en GitHub: publicar ahora o solo verificar la conexión
     inputs:
