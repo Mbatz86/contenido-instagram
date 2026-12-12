@@ -4,7 +4,7 @@
   "fecha": "2026-12-11",
   "hora": "19:00",
   "tipo": "reel",
-  "estado": "pendiente",
+  "estado": "aprobado",
   "escenas": [
     {"etiqueta": "Herramienta de TCC", "titulo": "Registro de pensamientos en 60 segundos.", "segundos": 4},
     {"etiqueta": "1 · La situación", "titulo": "Mi jefe me pidió hablar mañana.", "texto": "Escribe solo el hecho. Sin interpretarlo.", "segundos": 4.5},

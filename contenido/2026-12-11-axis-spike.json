@@ -4,7 +4,7 @@
   "fecha": "2026-12-11",
   "hora": "19:30",
   "tipo": "reel",
-  "estado": "pendiente",
+  "estado": "aprobado",
   "escenas": [
     {"etiqueta": "Psicología del trading", "titulo": "Qué le pasa a tu cerebro en un spike.", "segundos": 4},
     {"etiqueta": "Tu cuerpo", "titulo": "Se activa la alarma.", "texto": "Corazón rápido, respiración corta, manos tensas. Tu cuerpo lo vive como peligro.", "segundos": 5},
