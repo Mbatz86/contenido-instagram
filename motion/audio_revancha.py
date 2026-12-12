@@ -30,6 +30,9 @@ a[i0:i0 + n] += 0.25 * rng.standard_normal(n) * np.exp(-tt * 9)
 calma = np.clip((t - 13.3) / 1.5, 0, 1)
 for f in (220.0, 277.18, 329.63, 440.0):
     a += calma * 0.05 * np.sin(2 * np.pi * f * t)
+for t0 in (0.3, 5.6, 7.1, 8.9, 11.0, 13.6, 14.3, 15.4, 16.5, 18.6):
+    i0 = int(t0 * SR); n = int(0.08 * SR); tt = np.arange(n) / SR
+    a[i0:i0 + n] += 0.45 * np.sin(2 * np.pi * 620 * tt) * np.exp(-tt * 45)
 a *= np.minimum(1, t / 0.4) * np.clip((T - t) / 1.8, 0, 1)
 a = a / np.abs(a).max() * 0.6
 pcm = (np.stack([a, a], 1) * 32767).astype(np.int16)
