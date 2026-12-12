@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-psico-culpa-descansar",
+  "cuenta": "psicologia",
+  "fecha": "2026-12-12",
+  "hora": "18:00",
+  "tipo": "reel",
+  "estado": "pendiente",
+  "escenas": [
+    {"etiqueta": "Fin de semana", "titulo": "¿Te sientes culpable cuando descansas?", "segundos": 4},
+    {"etiqueta": "El pensamiento", "titulo": "“Si descanso, estoy perdiendo el tiempo.”", "texto": "Muchos crecimos escuchando que valemos por lo que producimos.", "segundos": 5},
+    {"etiqueta": "Qué pasa", "titulo": "Tu cuerpo para, pero tu mente sigue trabajando.", "texto": "Y llegas al lunes igual de cansado que el viernes.", "segundos": 5},
+    {"etiqueta": "Prueba esto hoy", "titulo": "Agenda 1 hora de descanso. En serio, en tu agenda.", "texto": "Antes y después, anota del 0 al 10 qué tanta culpa sientes.", "segundos": 5.5},
+    {"etiqueta": "Lo que vas a notar", "titulo": "La culpa sube al inicio… y luego baja.", "caja": "Descansar también es parte del trabajo.", "segundos": 5},
+    {"etiqueta": "¿Te pasa seguido?", "titulo": "Lo trabajamos en terapia.", "texto": "Escribe TERAPIA al WhatsApp y te cuento cómo.", "boton": "Link en mi perfil", "segundos": 5}
+  ],
+  "caption": "¿Te pasa que el sábado por fin tienes tiempo libre… y te sientes culpable por no estar haciendo algo “productivo”?\n\nDetrás suele haber un pensamiento como: “Si descanso, estoy perdiendo el tiempo”. Tu cuerpo para, pero tu mente sigue trabajando, y llegas al lunes igual de cansado.\n\nUn ejercicio de Terapia Cognitivo-Conductual para hoy:\n1. Agenda 1 hora de descanso, como si fuera una cita.\n2. Antes y después, anota del 0 al 10 cuánta culpa sientes.\n3. Observa qué pasa con ese número.\n\nDescansar no es flojera. También es parte del trabajo.\n\nSi esto te pasa seguido, escríbeme TERAPIA al WhatsApp (link en mi perfil).\n\n#psicologoguatemala #terapiacognitivoconductual #estreslaboral #saludmental #terapiaonline"
+}

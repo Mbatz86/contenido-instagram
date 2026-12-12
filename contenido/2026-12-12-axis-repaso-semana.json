@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-12-axis-repaso-semana",
+  "cuenta": "axis",
+  "fecha": "2026-12-12",
+  "hora": "18:30",
+  "tipo": "carrusel",
+  "estado": "pendiente",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Repaso de fin de semana",
+      "titulo": "5 preguntas para cerrar tu semana de trading.",
+      "subtitulo": "Antes de pensar en el lunes, revisa cómo operaste."
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Pregunta 1",
+      "titulo": "¿Respeté mi plan en cada operación?",
+      "texto": "No importa si ganaste o perdiste. Importa si hiciste lo que dijiste que ibas a hacer.",
+      "numero": "01"
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Pregunta 2",
+      "titulo": "¿Cuál fue mi peor decisión de la semana?",
+      "texto": "Y qué emoción había detrás: miedo, euforia, frustración, aburrimiento.",
+      "numero": "02"
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Pregunta 3",
+      "titulo": "¿Operé por revancha o por aburrimiento?",
+      "texto": "Si entraste para recuperar o porque “no pasaba nada”, ahí hay un patrón que trabajar.",
+      "numero": "03"
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Pregunta 4",
+      "titulo": "¿Respeté mi riesgo por operación?",
+      "texto": "Un solo lote de más puede borrar una semana entera de disciplina.",
+      "numero": "04"
+    },
+    {
+      "tipo": "interior",
+      "etiqueta": "Pregunta 5",
+      "titulo": "¿Qué voy a hacer distinto el lunes?",
+      "texto": "Solo una cosa. Concreta. Escrita. Si cambias todo, no cambias nada.",
+      "numero": "05"
+    },
+    {
+      "tipo": "cta",
+      "etiqueta": "Tu turno",
+      "titulo": "Tu resultado no se mide en un día. Se mide en tu proceso.",
+      "texto": "Guárdalo y respóndelo cada sábado.",
+      "boton": "Escribe AXIS"
+    }
+  ],
+  "caption": "El fin de semana el mercado descansa. Tu revisión no.\n\nAntes de pensar en el lunes, responde por escrito estas 5 preguntas:\n\n1. ¿Respeté mi plan en cada operación?\n2. ¿Cuál fue mi peor decisión y qué emoción había detrás?\n3. ¿Operé por revancha o por aburrimiento?\n4. ¿Respeté mi riesgo por operación?\n5. ¿Qué voy a hacer distinto el lunes? (solo una cosa)\n\nNo se trata de juzgarte. Se trata de ver tus patrones antes de que te cuesten dinero.\n\nGuárdalo y repítelo cada sábado. Escribe AXIS por mensaje directo si quieres trabajar tu disciplina.\n\n⚠️ Esto no es asesoría financiera. El trading conlleva alto riesgo y puedes perder todo tu capital.\n\n#psicologiadeltrading #tradingenespañol #indicessinteticos #disciplina #traderlatino"
+}
